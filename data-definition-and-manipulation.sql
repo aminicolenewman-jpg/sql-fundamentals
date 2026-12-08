@@ -1,4 +1,4 @@
-/* Ami Newman SQL 198214 HW 6, August 8th 2026 */
+/* Data Definition and Manipulation */
 
 USE master
 IF DB_ID('MyDB_AmiNewman') IS NOT NULL
