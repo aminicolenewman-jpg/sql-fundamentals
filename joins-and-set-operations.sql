@@ -1,4 +1,4 @@
-/* Ami Newman Homework 4 SQL 198214, July 26th 2026 */
+/* JOINS and Set Operations */
 
 USE Chinook
 
