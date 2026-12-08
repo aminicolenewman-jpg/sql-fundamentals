@@ -1,4 +1,4 @@
-/* Ami Newman SQL 198214 HW 3, July 12th 2026 */
+/* SQL Functions */
 
 USE Chinook
 
