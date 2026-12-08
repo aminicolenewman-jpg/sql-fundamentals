@@ -17,9 +17,3 @@ The exercises are organized by topic to demonstrate the development and practica
 ## Tools & Technologies
 - SQL Server
 - SQL Server Management Studio (SSMS)
-
-## Repository Structure
-Exercises are organized into folders by SQL concept, progressing from foundational queries to more advanced techniques. Each folder contains practice assignments and corresponding SQL scripts.
-
-## Purpose
-This repository showcases my hands-on experience developing SQL proficiency through structured exercises and independent problem-solving. It complements my [SQL Programming Project](#), which demonstrates the application of these skills to a larger, practical business reporting project.
