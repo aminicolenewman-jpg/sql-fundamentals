@@ -1,4 +1,4 @@
-/* Ami Newman HW 5 SQL 198214 August 3rd 2026 */
+/* CASE Statements and Aggregations */
 
 USE Chinook
 --Question 1
