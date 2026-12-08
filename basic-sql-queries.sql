@@ -1,5 +1,5 @@
 /*
-Ami Nicole Newman HW 1: Intro to SQL 198214, June 28th 2026
+SQL Fundamentals
 */
 
 -- Set the database
