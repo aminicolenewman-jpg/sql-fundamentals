@@ -1,4 +1,4 @@
-/* Ami Newman SQL 198214 HW 2, July 5th 2026 */
+/* SQL Filtering and Subqueries */
 
 USE Chinook
 
